@@ -1,0 +1,5 @@
+{
+  "name": "Live Freelancer Dashboard",
+  "description": "A real-time freelancer management system using Firebase Realtime Database to track clients, subscriptions, payments, and expenses with automated financial analytics and renewal reminders.",
+  "requestFramePermissions": []
+}
